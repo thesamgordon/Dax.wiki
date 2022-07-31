@@ -1,0 +1,9 @@
+## Welcome to the Dax Wiki!
+
+Dax is a chat bridge. This bot will relay all messages sent in the Guild chat to Discord, and vice-versa.
+Dax will need to be hosted on a machine that you own. Don't worry, it's not that hard! Dax will run on any operating system.
+
+
+This wiki will guide you through the steps to hosting Dax for your Hypixel guild!
+![](https://lh3.googleusercontent.com/hr8NNPfbCgV7mClA5povGuLpf3E9xZ7uP8aJI1Fr58SvO8tNdQHVIVrHcspa1KFYlVBcjn16mYGQT3QLOCRrqcNTIpgeazaHp7y_8BA037N8J-QP7L1m7MDrYNbZPulTQBMwnG5MK_z_14Adzfg8G1zKijNLjSal7jKSMBImga1Mj-g9eUK8jc2hv889vbBdLUe0z2ukveLKO-ZHZ3_gVdjtlaAAUrTNgGM___NIpgWDai_pzULlwWgl5ob6QNEKLV8M8MEf5g9Lz9UPyIJUjKtTe6okrr6EY-oLl5TWKsN3BxYuPw3hrZpzvvJIX4qsn5ClGmu1OL8V5JRBGNZ_ofAhhjA7EeElfZj18XRYaDOZFcv61pQIiliB7MCHupXacDwymH6bn0m2mbXRrGrSwW9lUluwJUq6eRDMfdOmOThLhZfb8ihScFFeMtrMhVhrfGGHOAOzW5-CnMFEU6DplCSZ72ysxZ0fgTceEV6X7GCsk4hNdtIstbeAEmTGmRjqUD2BvACPWeIUALAtx1I0UbH0rNGTi4B-Rlzg5lvoMkVLN632IeGflRFKxOILVbHcaBWxhrfhxdT1nli91Jz-94jrrgFxUEAKW84-rSsgo6CkA5V83ya7YrbLymM_1uAFRiPV0ajC88edP4aX6p2KA1j97QFmijXmyH_OEJST6JccJsowPclGZW0EvmWlcxm3O5DFBVipo09gGnmmFX4DTPeGmGZxNcvOaE71GqoMoA-yY1gC8UAdqqYXAfqIFrwo0f4sYNtOYYsgnBG8d4Ek0dcKn9VDo_BS1ymtBXtrp3horQzrRdeihi4t2Oz6hTmt8MFZYAUge-Gcq_oqAeJLE10rvjXUCKlQAifU5tVp=w1200-h600-no?authuser=1.png)
+
