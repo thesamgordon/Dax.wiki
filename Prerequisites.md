@@ -15,3 +15,5 @@ If you don't fit into Windows or MacOS, you can download your specific version a
 ***
 
 Open the file you downloaded, and go through the installation instructions.
+
+**That's all the prerequisites!**
