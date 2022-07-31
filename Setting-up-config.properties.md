@@ -33,3 +33,43 @@ Put the credentials in the config.
 
 This is the hardest part! In order for the bot to get through Microsofts authentication, you need to generate a unique token. 
 
+This website, in short, SUCKS. If you have any issues, feel free to contact me or create a GitHub issue.
+
+Head over to this link, and login with the same account you used for your alt account. https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/RegisteredApps
+
+Click **Create Application** at the top left. Name this Dax. Select this from the dropdown.
+![image](https://user-images.githubusercontent.com/51384418/182044857-8bd78777-7382-4707-82d9-f21a5be92a6a.png)
+
+Ignore the redirect URI, and select **Register**.
+
+You will be sent to a page with lots of information! Locate the Application (Client) ID. Copy-paste the entire thing, and put it after `msa-token=`
+
+## `discord-server-id=`
+
+We're almost done! 
+
+The first thing you need to do is enable discord developer mode. Open **User Settings** in Discord, look for **Advanced** on the left and enable developer mode. Exit out of settings, right-click the discord server with your bot and click copy ID. Paste the ID after `server-id=`
+
+## `main-channel-id=`
+
+Right-click on the channel you want all your messages from the guild to be sent to, copy the ID, and paste it after `main-channel-id=`
+
+## `officer-channel-id=`
+
+Right-click the channel you want all your officer messages to be sent to, copy the ID, and paste it after `officer-channel-id=`
+
+## `use-webhook=`
+
+This value is defaulted to `false`. If false, your messages will look like this: 
+![image](https://user-images.githubusercontent.com/51384418/182045152-913d99e8-f57d-422b-b50f-fa0bf04679d2.png)
+
+If set to `true`, your messages will look like this: <br/>
+![image](https://user-images.githubusercontent.com/51384418/182045199-0cf061c0-f530-460b-9cd4-496927700c1d.png)
+
+## `webhook-url=`
+
+If you have `use-webook=true`, you will need to input a webhook URL. To get this, right click on the main channel, click **Edit Channel**, locate **Integrations**, click **View Webhooks**, and click **New Webhook**. You can leave all the fields to their defaults, (The bot will overwrite them) and click **Copy Webhook URL**. Paste that after `webhook-url=`
+
+# Conclusion
+
+Wow, you're done! You will never have to do that again. Make sure you save your changes!
