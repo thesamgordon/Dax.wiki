@@ -10,7 +10,7 @@ Locate the folder with Dax.jar and config.properties. Right-click the folder and
 **From [GroovyPost](https://www.groovypost.com/howto/open-command-window-terminal-window-specific-folder-windows-mac-linux/):**
 
 
-To open a Terminal Window to a specific folder from Finder, you must make sure the New Terminal at Folder and New Terminal Tab at Folder services are activated. To activate these two services, select System Preferences from the Apple menu. Click Keyboard on the System Preferences dialog box. On the Keyboard dialog box, click the Shortcuts tab at the top and then select Services on the left. Under Files and Folders on the right, check the New Terminal at Folder and New Terminal Tab at Folder boxes. 
+To open a Terminal Window to a specific folder from Finder, you must make sure the New Terminal at Folder and New Terminal Tab at Folder services are activated. To activate these two services, select System Preferences from the Apple menu. Click Keyboard on the System Preferences dialog box. On the Keyboard dialog box, click the Shortcuts tab at the top and then select Services on the left. Under Files and Folders on the right, check the New Terminal at Folder and New Terminal Tab at Folder boxes. <br/>
 ![image](https://user-images.githubusercontent.com/51384418/182045587-471121af-5014-4b36-8368-3f31d1d6f013.png)
 
 
