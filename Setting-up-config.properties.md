@@ -25,19 +25,19 @@ Copy paste the link generated below into your browser, and follow the instructio
 While it is agreed that you should **NEVER** input your Minecraft information into any software, this piece of software is safe. It is open source, and all data in your config.properties does not leave your device. Absolutely no data is sent to anyone, including me.
 
 Choose an alt account that you want to be used as the bot. Make sure it's already in the guild. <br/>
-This bot will not run Minecraft, it will create a fake user and have that user join Hypixel. Although using chat macros is not allowed on Hypixel, in my experience, of over 6 months, I have had 0 accounts get banned because of this. Regardless, this bot is use at your own risk. I am not responsible.
+This bot will not run Minecraft, it will create a fake user and have that user join Hypixel. Although using chat macros is not allowed on Hypixel, in my experience, of over 6 months, I have had 0 accounts get banned because of this. Furthermore, it is confirmed by a staff member that this is allowed. Regardless, this bot is use at your own risk. I am not responsible.
 
 Put the Microsoft account credentials in the config. 
 
 ## `msa-token=`
 
-This is the hardest part! In order for the bot to get through Microsofts authentication, you need to generate a unique token. 
+This is the hardest part! In order for the bot to get through Microsoft's authentication, you need to generate a unique token. 
 
 This website, in short, SUCKS. If you have any issues, feel free to contact me or create a GitHub issue.
 
 Head over to this link, and login with the same account you used for your alt account. https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/RegisteredApps
 
-Click **Create Application** at the top left. Name this Dax. Select this from the dropdown.
+Click **Create Application** at the top left. Name this Dax. Select this from the drop-down.
 ![image](https://user-images.githubusercontent.com/51384418/182044857-8bd78777-7382-4707-82d9-f21a5be92a6a.png)
 
 Ignore the redirect URI, and select **Register**.
