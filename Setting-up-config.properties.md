@@ -27,7 +27,7 @@ While it is agreed that you should **NEVER** input your Minecraft information in
 Choose an alt account that you want to be used as the bot. Make sure it's already in the guild. <br/>
 This bot will not run Minecraft, it will create a fake user and have that user join Hypixel. Although using chat macros is not allowed on Hypixel, in my experience, of over 6 months, I have had 0 accounts get banned because of this. Regardless, this bot is use at your own risk. I am not responsible.
 
-Put the credentials in the config. 
+Put the Microsoft account credentials in the config. 
 
 ## `msa-token=`
 
@@ -68,7 +68,11 @@ If set to `true`, your messages will look like this: <br/>
 
 ## `webhook-url=`
 
-If you have `use-webook=true`, you will need to input a webhook URL. To get this, right click on the main channel, click **Edit Channel**, locate **Integrations**, click **View Webhooks**, and click **New Webhook**. You can leave all the fields to their defaults, (The bot will overwrite them) and click **Copy Webhook URL**. Paste that after `webhook-url=`
+If you have `use-webook=true`, you will need to input a webhook URL. To get this, right-click on the main channel, click **Edit Channel**, locate **Integrations**, click **View Webhooks**, and click **New Webhook**. You can leave all the fields to their defaults, (The bot will overwrite them) and click **Copy Webhook URL**. Paste that after `webhook-url=`
+
+## `ign=`
+
+Set this value to be the in-game-name for the account you are using for this bot. It is NOT the same username as above.
 
 # Conclusion
 
