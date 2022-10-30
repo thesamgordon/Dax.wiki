@@ -45,7 +45,7 @@ Click **Create Application** at the top left. Name this Dax. Select this from th
 
 Ignore the redirect URI, and select **Register**.
 
-You will be sent to a page with lots of information! Locate the `Application (Client) ID`. Copy-paste the entire thing, and put it after `msa-token=`
+You will be sent to a page with lots of information! Locate the **Application (Client) ID**. Copy-paste the entire thing, and put it after `msa-token=`
 
 ## `discord-server-id=`
 
