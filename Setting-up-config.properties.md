@@ -35,6 +35,9 @@ This is the hardest part! In order for the bot to get through Microsoft's authen
 
 This website, in short, SUCKS. If you have any issues, feel free to contact me or create a GitHub issue.
 
+### Edit: 
+> It seems that it is required for you to create a special Azure account. To do this, head over to [this link](https://signup.azure.com/signup?offer=ms-azr-0044p&appId=102&ref=azureplat-generic&redirectURL=https%3A%2F%2Fazure.microsoft.com%2Fen-us%2Fget-started%2Fwelcome-to-azure%2F&l=en-us&correlationId=2854d16a1a904491817519c9e1969d3b), sign in with your Microsoft account, and fill out the information. They will ask for a credit card number for verification, but nothing will be charged. 
+
 Head over to this link, and login with the same account you used for your alt account. https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/RegisteredApps
 
 Click **Create Application** at the top left. Name this Dax. Select this from the drop-down.
@@ -42,7 +45,7 @@ Click **Create Application** at the top left. Name this Dax. Select this from th
 
 Ignore the redirect URI, and select **Register**.
 
-You will be sent to a page with lots of information! Locate the Application (Client) ID. Copy-paste the entire thing, and put it after `msa-token=`
+You will be sent to a page with lots of information! Locate the `Application (Client) ID`. Copy-paste the entire thing, and put it after `msa-token=`
 
 ## `discord-server-id=`
 
