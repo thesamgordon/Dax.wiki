@@ -1,7 +1,3 @@
-# Launching the bot
-
-Please follow the instructions for your operating system:
-
 ## Windows 10/11
 
 Locate the folder with Dax.jar and config.properties. Right-click the folder and select **Open in Terminal**. Run `java -jar Dax.jar`, and your bot will start up! You're done!
