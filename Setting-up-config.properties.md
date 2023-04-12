@@ -21,35 +21,7 @@ Lastly, we need to invite the bot to your server. Back at the left, look for the
 
 Copy paste the link generated below into your browser, and follow the instructions.
 
-## Minecraft account information
-While it is agreed that you should **NEVER** input your Minecraft information into any software, this piece of software is safe. It is open source, and all data in your config.properties does not leave your device. Absolutely no data is sent to anyone, including me.
-
-Choose an alt account that you want to be used as the bot. Make sure it's already in the guild. <br/>
-This bot will not run Minecraft, it will create a fake user and have that user join Hypixel. Although using chat macros is not allowed on Hypixel, in my experience, of over 6 months, I have had 0 accounts get banned because of this. Furthermore, it is confirmed by a staff member that this is allowed. Regardless, this bot is use at your own risk. I am not responsible.
-
-Put the Microsoft account credentials in the config. 
-
-## `msa-token=`
-
-This is the hardest part! In order for the bot to get through Microsoft's authentication, you need to generate a unique token. 
-
-This website, in short, SUCKS. If you have any issues, feel free to contact me or create a GitHub issue.
-
-### Edit: 
-> It seems that it is required for you to create a special Azure account. To do this, head over to [this link](https://signup.azure.com/signup?offer=ms-azr-0044p&appId=102&ref=azureplat-generic&redirectURL=https%3A%2F%2Fazure.microsoft.com%2Fen-us%2Fget-started%2Fwelcome-to-azure%2F&l=en-us&correlationId=2854d16a1a904491817519c9e1969d3b), sign in with your Microsoft account, and fill out the information. They will ask for a credit card number for verification, but nothing will be charged. 
-
-Head over to this link, and login with the same account you used for your alt account. https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/RegisteredApps
-
-Click **Create Application** at the top left. Name this Dax. Select this from the drop-down.
-![image](https://user-images.githubusercontent.com/51384418/182044857-8bd78777-7382-4707-82d9-f21a5be92a6a.png)
-
-Ignore the redirect URI, and select **Register**.
-
-You will be sent to a page with lots of information! Locate the **Application (Client) ID**. Copy-paste the entire thing, and put it after `msa-token=`
-
 ## `discord-server-id=`
-
-We're almost done! 
 
 The first thing you need to do is enable discord developer mode. Open **User Settings** in Discord, look for **Advanced** on the left and enable developer mode. Exit out of settings, right-click the discord server with your bot and click copy ID. Paste the ID after `server-id=`
 
@@ -72,10 +44,6 @@ If set to `true`, your messages will look like this: <br/>
 ## `webhook-url=`
 
 If you have `use-webook=true`, you will need to input a webhook URL. To get this, right-click on the main channel, click **Edit Channel**, locate **Integrations**, click **View Webhooks**, and click **New Webhook**. You can leave all the fields to their defaults, (The bot will overwrite them) and click **Copy Webhook URL**. Paste that after `webhook-url=`
-
-## `ign=`
-
-Set this value to be the in-game-name for the account you are using for this bot. It is NOT the same username as above.
 
 # Conclusion
 
